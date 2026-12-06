@@ -152,6 +152,9 @@ p{line-height:1.8;color:#4a5568}
 .leader-card{background:#fff;border:1px solid #e2e8e0;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.06);display:flex;flex-direction:column}
 .leader-photo-wrap{position:relative;aspect-ratio:16/11;overflow:hidden;background:#e2e8e0}
 .leader-photo-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.leader-photo-wrap--portrait{padding:56px 24px 24px;box-sizing:border-box;display:flex;justify-content:center;background:radial-gradient(ellipse at 50% 40%,rgba(75,123,98,.28),transparent 70%),linear-gradient(135deg,#0d1f19,#1a3d30)}
+.leader-photo-wrap--portrait img{width:auto;max-width:100%;height:100%;object-fit:contain;object-position:center;border-radius:10px;outline:1px solid rgba(255,255,255,.18);box-shadow:0 12px 32px rgba(0,0,0,.28)}
+.leader-photo-wrap--portrait .leader-role-badge{top:16px;left:50%;transform:translateX(-50%);white-space:nowrap}
 .leader-photo-placeholder{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0d1f19,#1a3d30);color:rgba(255,255,255,.3);font-family:'Sora',sans-serif;font-size:3rem;font-weight:800}
 .leader-role-badge{position:absolute;top:14px;left:14px;background:rgba(0,123,94,.92);color:#fff;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:5px}
 .leader-body{padding:26px 28px 28px}
@@ -323,8 +326,8 @@ p{line-height:1.8;color:#4a5568}
 
     <!-- Managing Director -->
     <div class="leader-card reveal">
-      <div class="leader-photo-wrap">
-        <div class="leader-photo-placeholder" aria-hidden="true">MD</div>
+      <div class="leader-photo-wrap leader-photo-wrap--portrait">
+        <img src="<?php echo site_url('/assets/images/team/Nafees-Bhatti-Managing%20Director-Bhatti-Chemicals-Industry.png'); ?>" alt="Nafees Qamar, Managing Director of Bhatti Chemicals Industry" loading="lazy">
         <span class="leader-role-badge" style="background:rgba(200,146,42,.92);">Managing Director</span>
       </div>
       <div class="leader-body">
